@@ -3,6 +3,7 @@
 Real-time object detection using **ZED 2i camera** and **Google Coral USB Accelerator** on Raspberry Pi 5.
 
 ## 🚀 Features
+
 - Real-time object detection with high FPS
 - Google Coral Edge TPU acceleration
 - ZED 2i 3D depth camera (UVC mode)
@@ -11,6 +12,7 @@ Real-time object detection using **ZED 2i camera** and **Google Coral USB Accele
 - VNC / HDMI visual output
 
 ## 🧠 Model
+
 - **SSD MobileNet V2** (INT8 quantized)
 - **COCO dataset** (90 classes)
 - Edge TPU optimized `.tflite` format
@@ -41,6 +43,7 @@ Rotus/
 ```
 
 ## 🧰 Hardware Requirements
+
 - **Raspberry Pi 5** (or Pi 4)
 - **Google Coral USB Accelerator**
 - **ZED 2i stereo camera**
@@ -49,6 +52,7 @@ Rotus/
 - 4GB+ RAM recommended
 
 ## 🖥️ Software Requirements
+
 - Ubuntu / Raspberry Pi OS (64-bit)
 - Python 3.8 or 3.9
 - Edge TPU runtime
@@ -108,32 +112,40 @@ Press **'q'** or **ESC** to exit.
 ## 🧪 Troubleshooting
 
 ### Coral TPU not detected
+
 ```bash
 lsusb | grep "Global Unichip"
 ```
+
 Should show: `Bus XXX Device XXX: ID 1a6e:089a Global Unichip Corp.`
 
 If not detected:
+
 - Check USB-C cable (must be **data** cable, not charging-only)
 - Try different USB 3.0 port
 - Reinstall Edge TPU runtime
 
 ### ZED camera not opening
+
 ```bash
 v4l2-ctl --list-devices
 ```
+
 Should show ZED camera. If not:
+
 - Enable UVC mode in ZED settings
 - Check USB connection
 - Update camera firmware
 
 ### Python version issues
+
 - Python 3.9+ may cause compatibility issues
 - Use Python 3.8 for best stability
 
 ## 🎯 Detected Objects (COCO Classes)
 
 The model can detect 90 object classes including:
+
 - **Person**
 - **Vehicles**: car, truck, bus, motorcycle, bicycle
 - **Animals**: dog, cat, bird, horse, cow, etc.

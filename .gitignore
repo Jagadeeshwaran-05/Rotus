@@ -19,5 +19,9 @@ Thumbs.db
 .vscode/
 .idea/
 
+# Model files (download separately)
+models/*.tflite
+models/*.txt
+
 # Large model cache (optional)
 *.zip
